@@ -20,7 +20,6 @@
 
     const savedLang = storedLang();
     let currentLang = savedLang || systemLang;
-    let collapsedYears = {};
     let menuQuery = '';
 
     // Language notification
@@ -92,52 +91,6 @@
                 return `<div class="menu-card ${cls}"><h4>${item.name}</h4><p>${item.desc}</p><span class="price-tag">${item.price}</span></div>`;
             }).join('')}</div>
         </section>`;
-    }
-
-    function renderArchiveSection() {
-        const archive = archiveData[currentLang];
-        return `<div class="archive-grid">${archive.map(entry => {
-            const isCollapsed = collapsedYears[entry.date] || false;
-            const entryId = `entry-${entry.date.replace(/[^\d]/g, '')}`;
-            return `<article class="archive-year-card ${isCollapsed ? 'collapsed' : ''}" data-year="${entry.date}">
-                <button type="button" class="archive-year-header" aria-expanded="${!isCollapsed}" aria-controls="${entryId}">
-                    <span>📜 ${entry.date} — ${entry.title}</span><span class="toggle-icon">▼</span>
-                </button>
-                <div class="archive-year-content" id="${entryId}">
-                    <div class="archive-entry-text">${entry.text}</div>
-                    ${entry.quote ? `<div class="archive-quote">"${entry.quote}"</div>` : ''}
-                    ${entry.tag ? `<div style="margin-top:0.4rem"><span class="archive-tag">🏷️ ${entry.tag}</span></div>` : ''}
-                </div>
-            </article>`;
-        }).join('')}</div>`;
-    }
-
-    function attachArchiveEvents() {
-        document.querySelectorAll('.archive-year-card').forEach(card => {
-            const header = card.querySelector('.archive-year-header');
-            header.addEventListener('click', () => {
-                const collapsed = card.classList.toggle('collapsed');
-                collapsedYears[card.dataset.year] = collapsed;
-                header.setAttribute('aria-expanded', String(!collapsed));
-            });
-        });
-
-        const tools = document.querySelector('.archive-tools');
-        if (!tools) return;
-        tools.querySelector('[data-archive-action="expand"]').addEventListener('click', () => {
-            document.querySelectorAll('.archive-year-card').forEach(card => {
-                card.classList.remove('collapsed');
-                collapsedYears[card.dataset.year] = false;
-                card.querySelector('.archive-year-header').setAttribute('aria-expanded', 'true');
-            });
-        });
-        tools.querySelector('[data-archive-action="collapse"]').addEventListener('click', () => {
-            document.querySelectorAll('.archive-year-card').forEach(card => {
-                card.classList.add('collapsed');
-                collapsedYears[card.dataset.year] = true;
-                card.querySelector('.archive-year-header').setAttribute('aria-expanded', 'false');
-            });
-        });
     }
 
     function renderTestimoniesSection() {
@@ -301,15 +254,7 @@
             `;
             attachMenuSearch();
         } else if (page === 'archive') {
-            document.getElementById('pageContent').innerHTML = `
-                <h2>${t.archiveTitle}</h2>
-                <div class="archive-tools">
-                    <button type="button" class="tool-btn" data-archive-action="expand">${t.archiveExpandAll}</button>
-                    <button type="button" class="tool-btn" data-archive-action="collapse">${t.archiveCollapseAll}</button>
-                </div>
-                ${renderArchiveSection()}
-            `;
-            attachArchiveEvents();
+            osMount(document.getElementById('pageContent'), currentLang);
         } else if (page === 'testimonies') {
             document.getElementById('pageContent').innerHTML = `
                 <h2>${t.testimoniesTitle}</h2>

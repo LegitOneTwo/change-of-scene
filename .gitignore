@@ -1,5 +1,4 @@
 .DS_Store
 Thumbs.db
-add_item.py
-add_item.bat
+_local/
 __pycache__/
