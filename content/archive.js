@@ -226,6 +226,20 @@ const archiveData = {
       "quote": "An hour borrowed is still an hour owed."
     },
     {
+      "date": "05/04/2007",
+      "title": "The Slow Tuesday",
+      "text": "For one day in April the café does nothing. No door moves, no lamp changes, no guest is late or early, and no cup comes back. The barista serves fourteen coffees and writes the date in the ledger, and under it: 'Nothing. Kept.' The staff have a rule about this: an ordinary day is not the absence of a Scene Change, it is the café resting before one.",
+      "tag": "Resilience",
+      "quote": "A quiet day is also a thing that happens."
+    },
+    {
+      "date": "22/09/2007",
+      "title": "The Poured Cup",
+      "text": "The bell is silent all morning, so the barista does not look up. By ten the hall is empty and there are four cups on the counter, poured and still steaming, though nobody ordered them. Each one is exactly what the guest who arrives that afternoon will ask for. The last goes cold before its guest comes in, and he drinks it without noticing.",
+      "tag": "Guests",
+      "quote": "The café is sometimes ready before you are."
+    },
+    {
       "date": "07/03/2008",
       "title": "Scene Change",
       "text": "The first 'Scene Change.' The walls shift from beige to pale green. New lamps appear overnight. Music begins playing from invisible speakers. Regulars notice the changes only a week later. The barista says: 'It happens. The café has moods.' A new section appears on the menu: cold cocktails.",
@@ -259,6 +273,13 @@ const archiveData = {
       "text": "The barista starts keeping a ledger of Scene Changes: date, hour, colour of the walls, music, number of guests present. Within a month the entries stop matching the room. A page logs a change to blue on a day the walls were beige; another records a guest who was not there. The ledger is kept anyway, because twice it has described a change three days before it happened.",
       "tag": "Records",
       "quote": "Write it down. Later you will be glad someone did."
+    },
+    {
+      "date": "09/02/2009",
+      "title": "Cocktails in Winter",
+      "text": "The cold section is six months old and has not yet met a real winter. In February a guest orders the coldest drink on the list during a snowstorm, and the ice does not melt: not while he drinks, not an hour after he leaves the glass on the counter. The barista writes the temperature in the ledger, minus four outside and minus four in the cup. At closing the ice is still there.",
+      "tag": "Menu",
+      "quote": "Some things the café keeps cold on purpose."
     },
     {
       "date": "17/03/2010",
@@ -296,6 +317,13 @@ const archiveData = {
       "quote": "Space is just a suggestion. It can be rewritten."
     },
     {
+      "date": "18/10/2011",
+      "title": "The Fogged Window",
+      "text": "Window №7 fogs from the inside, though the room is warm and the glass is never cold. A guest draws a street in the condensation with one finger; by evening the same street is written on the outside of the glass, in reverse, and it is a street that exists nine blocks away. The window clears on its own at closing. The barista has stopped wiping it.",
+      "tag": "Window №7",
+      "quote": "What you draw is still there when you turn around."
+    },
+    {
       "date": "29/02/2012",
       "title": "Leap Day",
       "text": "February 29th happens twice. The first time is ordinary. At midnight the date does not change, the guests who stayed are served the same breakfast again, and the newspapers outside still read the 29th. Half the room remembers the first day, half does not. The barista serves both groups the same coffee and charges once. By the second midnight the calendar agrees to move on.",
@@ -331,6 +359,20 @@ const archiveData = {
       "quote": "The world did not end. It simply changed scene without telling us."
     },
     {
+      "date": "07/11/2013",
+      "title": "The Thursday Man",
+      "text": "A man in a grey coat sits at the window table on the first Thursday of November and orders nothing. The barista brings him a cup and he leaves exact change. He is there the following Thursday, and the one after that. By the end of the month the staff have stopped asking his name, and the seat is left free on Thursdays without anyone ever deciding to leave it free.",
+      "tag": "Guests",
+      "quote": "Some regulars arrive before the habit does."
+    },
+    {
+      "date": "03/06/2014",
+      "title": "Held Open",
+      "text": "A guest holds the second entrance open for the person behind him. The person never comes through, and the corridor visible past the door keeps going: past the corner shop, past the crossing, past the point where the street should end. He lets the door go and it closes on an ordinary street. The barista, mopping, says only that you should not hold it open for people you have not met.",
+      "tag": "Liminality",
+      "quote": "Some doors are for one person at a time."
+    },
+    {
       "date": "01/04/2015",
       "title": "The Investor",
       "text": "The café receives investment from Studio 666 — a private organization with interests in liminal spaces. Funding allows for expansion of the menu and renovation of the interior. The secret menu appears: 'Liminal Cola' (sparkling with ozone and vanilla). Studio 666 representatives never appeared in person — all negotiations were conducted through notes left on the bar counter.",
@@ -364,6 +406,13 @@ const archiveData = {
       "text": "A second ledger appears in the office, bound in red, with no title. It records income, expenses and a third column whose heading is illegible. The numbers in that column rearrange themselves overnight. The café's accountant refuses to open it after the first attempt; Studio 666's quarterly notes always quote it exactly, page and line, without ever having been given the book.",
       "tag": "Investment",
       "quote": "Some accounts are kept in a currency you cannot count."
+    },
+    {
+      "date": "15/03/2016",
+      "title": "The Nameless Drink, Priced",
+      "text": "The drink that appeared after the fourth condition has stood on the menu for eight months without a price. In March a price appears beside it, in handwriting the barista does not recognise, and it is exactly the cost of the cup and the coffee inside it. Guests begin ordering it because it is the cheapest thing on the list. Studio 666's quarterly note mentions the change before it happens, and does not explain it.",
+      "tag": "Investment",
+      "quote": "A price is a kind of signature."
     },
     {
       "date": "02/02/2017",
@@ -872,6 +921,20 @@ const archiveData = {
       "quote": "Одолженный час всё равно остаётся долгом."
     },
     {
+      "date": "05/04/2007",
+      "title": "Тихий вторник",
+      "text": "Один апрельский день кафе не делает ничего. Двери не двигаются, лампы не меняются, никто из гостей не опаздывает и не приходит раньше, и ни одна чашка не возвращается. Бармен подаёт четырнадцать кофе и записывает в журнал дату, а под ней: «Ничего. Сохранено». У персонала есть правило на этот счёт: обычный день — не отсутствие Смены сцены, а отдых кафе перед ней.",
+      "tag": "Устойчивость",
+      "quote": "Тихий день — тоже событие."
+    },
+    {
+      "date": "22/09/2007",
+      "title": "Налитая чашка",
+      "text": "Колокольчик молчит всё утро, и бармен не поднимает головы. К десяти зал пуст, а на стойке стоят четыре чашки — налитые и ещё горячие, хотя никто их не заказывал. В каждой ровно то, что попросит гость, который придёт после обеда. Последняя остывает раньше, чем её гость переступает порог, и он выпивает её, ничего не заметив.",
+      "tag": "Гости",
+      "quote": "Иногда кафе готово раньше тебя."
+    },
+    {
       "date": "07/03/2008",
       "title": "Смена сцены",
       "text": "Первая 'Смена сцены'. Стены меняют цвет с бежевого на бледно-зелёный. За ночь появляются новые светильники. Музыка начинает играть из невидимых колонок. Постоянные гости замечают изменения только через неделю. Бармен говорит: 'Так бывает. У кафе есть настроение.' В меню появляется новый раздел: холодные коктейли.",
@@ -905,6 +968,13 @@ const archiveData = {
       "text": "Бармен начинает вести журнал Смен сцены: дата, час, цвет стен, музыка, число гостей. Через месяц записи перестают совпадать с залом. На одной странице отмечена смена на синий в день, когда стены были бежевыми; на другой записан гость, которого не было. Журнал всё равно ведут: дважды он описал смену за три дня до того, как она случилась.",
       "tag": "Рекорды",
       "quote": "Записывай. Позже ты будешь рад, что кто-то это сделал."
+    },
+    {
+      "date": "09/02/2009",
+      "title": "Коктейли зимой",
+      "text": "Холодной секции полгода, и настоящей зимы она ещё не видела. В феврале гость заказывает самый холодный напиток из списка во время метели, и лёд не тает: ни пока он пьёт, ни через час после того, как он оставил стакан на стойке. Бармен записывает температуру в журнал: минус четыре на улице и минус четыре в стакане. К закрытию лёд всё ещё там.",
+      "tag": "Меню",
+      "quote": "Некоторое кафе держит холодным нарочно."
     },
     {
       "date": "17/03/2010",
@@ -942,6 +1012,13 @@ const archiveData = {
       "quote": "Пространство - это всего лишь предложение. Его можно переписать."
     },
     {
+      "date": "18/10/2011",
+      "title": "Запотевшее окно",
+      "text": "Окно №7 запотевает изнутри, хотя в зале тепло и стекло холодным не бывает. Гость рисует пальцем улицу на конденсате; к вечеру та же улица появляется снаружи стекла, в зеркальном отражении, и это улица, которая находится в девяти кварталах отсюда. К закрытию окно очищается само. Бармен больше его не протирает.",
+      "tag": "Окно №7",
+      "quote": "Нарисованное остаётся, когда ты отворачиваешься."
+    },
+    {
       "date": "29/02/2012",
       "title": "Високосный день",
       "text": "Двадцать девятое февраля случается дважды. Первый раз обычный. В полночь дата не меняется, оставшимся гостям снова подают тот же завтрак, а газеты на улице всё ещё от 29-го. Половина зала помнит первый день, половина нет. Бармен наливает обеим половинам одинаковый кофе и берёт деньги один раз. Ко второй полуночи календарь соглашается идти дальше.",
@@ -977,6 +1054,20 @@ const archiveData = {
       "quote": "Мир не закончился. Он просто сменил сцену, не предупредив нас."
     },
     {
+      "date": "07/11/2013",
+      "title": "Четверговый человек",
+      "text": "Мужчина в сером пальто садится за столик у окна в первый четверг ноября и ничего не заказывает. Бармен приносит ему чашку, и он оставляет точную сумму. В следующий четверг он снова там, и через неделю тоже. К концу месяца персонал перестаёт спрашивать его имя, а место по четвергам остаётся свободным без всякого решения об этом.",
+      "tag": "Гости",
+      "quote": "Некоторые постоянные приходят раньше привычки."
+    },
+    {
+      "date": "03/06/2014",
+      "title": "Придержанная дверь",
+      "text": "Гость придерживает вторую дверь для того, кто идёт следом. Тот так и не появляется, а коридор за дверью всё тянется: мимо углового магазина, мимо перекрёстка, дальше того места, где улица должна закончиться. Он отпускает дверь, и та закрывается на обычную улицу. Бармен, вытирая пол, говорит только, что не стоит придерживать её для тех, кого ты не встречал.",
+      "tag": "Лиминальность",
+      "quote": "Некоторые двери — для одного за раз."
+    },
+    {
       "date": "01/04/2015",
       "title": "Инвестор",
       "text": "Кафе получает инвестиции от Студии 666 - частной организации, интересующейся лиминальными пространствами. Финансирование позволяет расширить меню и провести ремонт интерьера. Появляется секретное меню: 'Liminal Cola' (газировка с озоном и ванилью). Представители Студии 666 ни разу не появились лично - все переговоры велись через записки, оставленные на барной стойке.",
@@ -1010,6 +1101,13 @@ const archiveData = {
       "text": "В кабинете появляется второй журнал, в красном переплёте, без названия. В нём доходы, расходы и третья графа с нечитаемым заголовком. Цифры в этой графе за ночь меняются местами. Бухгалтер кафе отказывается открывать её после первой попытки; квартальные записки Студии 666 всегда цитируют её точно, страница и строка, хотя книгу им никогда не передавали.",
       "tag": "Инвестиции",
       "quote": "Некоторые счета ведут в валюте, которую нельзя посчитать."
+    },
+    {
+      "date": "15/03/2016",
+      "title": "Напиток без названия, с ценой",
+      "text": "Напиток, появившийся после четвёртого условия, восемь месяцев стоит в меню без цены. В марте рядом с ним появляется цена, написанная почерком, которого бармен не узнаёт, и это ровно стоимость чашки и кофе в ней. Гости начинают заказывать его, потому что это самое дешёвое в меню. Квартальная записка Студии 666 упоминает это изменение до того, как оно случилось, и не объясняет его.",
+      "tag": "Инвестиции",
+      "quote": "Цена — тоже своего рода подпись."
     },
     {
       "date": "02/02/2017",
